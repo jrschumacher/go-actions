@@ -112,7 +112,7 @@ runs:
         echo "goreleaser-args=$goreleaser_args" >> $GITHUB_OUTPUT
 
     - name: Run Release Please
-      uses: googleapis/release-please-action@v5.0.0
+      uses: googleapis/release-please-action@v5.0.2
       id: release
       with:
         token: ${{ inputs.release-token }}
